@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 248" width="1000" height="248" role="img">
+<title>After authorization, a nonpositive ID returns 400, an absent user returns 404, and a match returns 200 with a DTO.</title>
+<rect width="1000" height="248" rx="20" fill="#10182d"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#f3f6ff">
+<text x="32" y="43" font-size="17" font-weight="600" fill="#aabbda">AFTER AUTHORIZATION</text>
+<text x="32" y="132" font-size="24" font-weight="600" fill="#f3f6ff">GET /api/users/{id}</text>
+<path d="M266 124H310 M310 55V193 M310 55H350 M310 124H350 M310 193H350" fill="none" stroke="#7287af" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="350" cy="55" r="5" fill="#ffbe85"/><text x="369" y="63" font-size="22" font-weight="600" fill="#f3f6ff">ID is zero or negative</text><rect x="650" y="30" width="316" height="50" rx="10" fill="#ffbe85" fill-opacity=".12"/><text x="672" y="63" font-size="22" font-weight="600" fill="#ffbe85">400   Bad Request</text>
+<circle cx="350" cy="124" r="5" fill="#c0acff"/><text x="369" y="132" font-size="22" font-weight="600" fill="#f3f6ff">No matching row</text><rect x="650" y="99" width="316" height="50" rx="10" fill="#c0acff" fill-opacity=".12"/><text x="672" y="132" font-size="22" font-weight="600" fill="#c0acff">404   Not Found</text>
+<circle cx="350" cy="193" r="5" fill="#60e5ce"/><text x="369" y="201" font-size="22" font-weight="600" fill="#f3f6ff">User found</text><rect x="650" y="168" width="316" height="50" rx="10" fill="#60e5ce" fill-opacity=".12"/><text x="672" y="201" font-size="22" font-weight="600" fill="#60e5ce">200   OK  ·  UserDto</text>
+</g></svg>

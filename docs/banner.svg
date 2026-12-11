@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img">
+<title>C# developer code vs production code</title>
+<rect width="1000" height="230" rx="20" fill="#10182d"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#f3f6ff">
+<circle cx="886" cy="115" r="95" fill="#192943"/>
+<text x="42" y="49" font-size="18" font-weight="700" fill="#c0acff">C#   /   ASP.NET CORE   +   EF CORE</text>
+<text x="40" y="113" font-size="49" font-weight="600" fill="#f3f6ff">Developer code</text><text x="40" y="174" font-size="49" font-weight="600" fill="#60e5ce">vs production code</text>
+<rect x="626" y="65" width="147" height="100" rx="12" fill="#29274e" stroke="#c0acff" stroke-width="3"/>
+<path d="M627 91H772 M665 112l-14 13 14 13 M702 112l14 13-14 13 M688 108l-10 34" fill="none" stroke="#c0acff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="643" cy="79" r="3" fill="#c0acff"/><circle cx="654" cy="79" r="3" fill="#c0acff"/><circle cx="665" cy="79" r="3" fill="#c0acff"/>
+<path d="M789 115h45m-11-11 11 11-11 11" fill="none" stroke="#aabbda" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M902 58l46 18v32q0 43-46 67-46-24-46-67V76Z M881 113l15 15 28-32" fill="none" stroke="#60e5ce" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
